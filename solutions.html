@@ -292,11 +292,19 @@ footer{background:var(--dark)}
 
 <section style="background:var(--light)" id="trident">
   <div style="max-width:900px">
-    <span class="badge badge-dev">In development &middot; powers smarIQ</span>
+    <span class="badge badge-dev">Powers smarIQ &middot; in active development</span>
     <div class="section-label">Trident</div>
-    <h2 class="section-title">A document-reading engine built for accuracy</h2>
-    <p style="color:var(--muted);margin-bottom:16px">Trident is eSolve's engine for reading exam papers and study documents. It handles digital and scanned pages, identifies questions, options and answer keys, and keeps a cropped image of the original next to each card so the source is always visible.</p>
-    <p style="color:var(--muted)"><strong style="color:var(--dark)">Coming next:</strong> reading scanned pages back into editable text, with figures and tables kept as images.</p>
+    <h2 class="section-title">Source fidelity, by design</h2>
+    <p style="color:var(--muted);margin-bottom:16px">Trident is eSolve's document engine for exam papers and study material. Most tools paraphrase a page and hope it's right. Trident treats the original page as the source of truth: every card it creates can be traced back to the exact pixels it came from.</p>
+    <ul style="color:var(--muted);margin:0 0 20px 20px;line-height:1.9">
+      <li><strong style="color:var(--dark)">Source-anchored cards.</strong> Each card carries a pixel-exact crop of the question, options and answer from the original page.</li>
+      <li><strong style="color:var(--dark)">Character-level verification.</strong> Extracted text is checked against the source. On any mismatch, the original crop is kept, so nothing is silently rewritten.</li>
+      <li><strong style="color:var(--dark)">Layout-aware parsing.</strong> Detects question anchors, option regions and answer keys, including keys supplied as a separate file.</li>
+      <li><strong style="color:var(--dark)">Built for scans.</strong> Handles digital PDFs and scanned papers alike.</li>
+      <li><strong style="color:var(--dark)">Format-agnostic.</strong> General layout rules instead of per-paper templates, so new exam formats work without custom code.</li>
+      <li><strong style="color:var(--dark)">Self-hosted.</strong> Documents are read on our own engine, not sent to a third-party AI service.</li>
+    </ul>
+    <p style="color:var(--muted)"><strong style="color:var(--dark)">Coming next: multi-reader consensus.</strong> Independent readers must agree before text replaces the source image, with figures, diagrams and tables kept as images.</p>
   </div>
 </section>
 
