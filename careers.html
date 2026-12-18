@@ -207,6 +207,18 @@ footer{background:var(--dark)}
 .facts b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
 @media(max-width:960px){.facts{grid-template-columns:1fr 1fr}}
 @media(max-width:580px){.facts{grid-template-columns:1fr}}
+
+/* LEGAL */
+.legal{max-width:820px}
+.legal h2{font-family:'Barlow Condensed',sans-serif;font-size:1.6rem;font-weight:800;margin:34px 0 10px}
+.legal h2:first-child{margin-top:0}
+.legal p,.legal li{color:#444;font-size:15px;line-height:1.75}
+.legal p{margin-bottom:12px}
+.legal ul{margin:0 0 14px 22px}
+.legal a{color:var(--red)}
+.legal .updated{color:var(--muted);font-size:13px;margin-bottom:24px}
+.footer-bottom .legal-links{margin-top:6px}
+.footer-bottom .legal-links a{color:rgba(255,255,255,.5);margin:0 8px}
 </style>
 
 </head>
@@ -342,6 +354,7 @@ footer{background:var(--dark)}
   </div>
   <div class="footer-bottom">
     <p>&copy; <span class="yr"></span> <strong style="color:rgba(255,255,255,.65)">eSolve Technologies</strong>. smarIQ and Carded are products of eSolve Technologies. All rights reserved.</p>
+    <p class="legal-links"><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a></p>
   </div>
 </footer>
 <button id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fa fa-arrow-up"></i></button>
